@@ -38,4 +38,9 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
+
+    // Implementações necessárias oara utilizar o rerofit
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    // Retrofit com GSON
+     implementation("com.squareup.retrofit2:converter-gson:2.9.0")
 }
